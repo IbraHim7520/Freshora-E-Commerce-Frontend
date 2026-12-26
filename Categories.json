@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Fruits & Vegetables",
+    "slug": "fruits-vegetables",
+    "description": "Fresh and seasonal fruits for everyday nutrition.",
+    "status": "Active",
+    "createdAt": "Oct 02, 2026"
+  },
+  {
+    "id": 2,
+    "name": "Dairy Products",
+    "slug": "dairy-products",
+    "description": "Milk, cheese, butter, eggs and dairy essentials.",
+    "status": "Active",
+    "createdAt": "Oct 04, 2026"
+  },
+  {
+    "id": 4,
+    "name": "Meat & Fish",
+    "slug": "meat-fish",
+    "description": "Fresh meat and fish for your everyday meals.",
+    "status": "Active",
+    "createdAt": "Oct 05, 2026"
+  },
+  {
+    "id": 5,
+    "name": "Beverages",
+    "slug": "beverages",
+    "description": "Refreshing drinks, juices and everyday beverages.",
+    "status": "Active",
+    "createdAt": "Oct 06, 2026"
+  },
+  {
+    "id": 6,
+    "name": "Snacks",
+    "slug": "snacks",
+    "description": "Tasty snacks and treats for every occasion.",
+    "status": "Inactive",
+    "createdAt": "Oct 08, 2026"
+  },
+  {
+    "id": 7,
+    "name": "Bakery",
+    "slug": "bakery",
+    "description": "Bread, cakes and freshly baked goods.",
+    "status": "Active",
+    "createdAt": "Oct 09, 2026"
+  },
+  {
+    "id": 8,
+    "name": "Frozen Foods",
+    "slug": "frozen-foods",
+    "description": "Convenient frozen meals and food essentials.",
+    "status": "Active",
+    "createdAt": "Oct 10, 2026"
+  }
+]
